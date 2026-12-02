@@ -183,7 +183,7 @@
     }
 
     var body = document.body;
-    // A small panel under the page title, in the normal page flow (CSS: .vp in base.css).
+    // A small panel near the end of the page, in the normal page flow (CSS: .vp in base.css).
     // Not a dialog: no aria-modal, no focus trap, no inert background.
     var banner = document.createElement("section");
     banner.id = "visitor-prompt";
@@ -227,15 +227,15 @@
       btn.addEventListener("click", function () { choose(btn.getAttribute("data-role")); });
     });
 
-    // Place it inside <main> right after the title band (.hero on the home
-    // page, .page-head on inner pages); else first in #main; else after the
-    // site header.
+    // Place it near the end of <main>, just before the phone strip (or at the
+    // very end of <main> if there is none), so it never sits between the page
+    // title and the content people came for. Else after the site header.
     var main = document.getElementById("main");
-    var head = main ? main.querySelector(".hero, .page-head") : null;
-    if (head && head.parentNode) {
-      head.parentNode.insertBefore(banner, head.nextSibling);
+    var strip = main ? main.querySelector(".phone-strip") : null;
+    if (strip && strip.parentNode) {
+      strip.parentNode.insertBefore(banner, strip);
     } else if (main) {
-      main.insertBefore(banner, main.firstChild);
+      main.appendChild(banner);
     } else {
       var header = document.querySelector(".site-header");
       if (header && header.parentNode) header.parentNode.insertBefore(banner, header.nextSibling);

@@ -27,7 +27,7 @@ This guide is **binding** for everyone translating pages of this site. Use it to
 - **Times:** "5 p. m.", "8:30 a. m. a 5:30 p. m.". "Mon–Fri 8:30–5:30" becomes "lunes a viernes, de 8:30 a. m. a 5:30 p. m.". Days are lowercase.
 - **Money:** US format, with the sign first and a comma for thousands: "$580", "$31,900", "unos $95,700 al año". Do not write "580 dólares" or "$580,00".
 - **Numbers and percentages:** "80 horas", "6 meses", "100%" (no space, everywhere; the glossary's older "100 %" is replaced). Use numerals, as the English does. Ages: "de 19 a 64 años", "menor de 26 años".
-- **Phone numbers:** copy them exactly as written in the English HTML, including the format, for example `1-877-805-5312`, `(866) 223-2817`, `2-1-1`. Never change a `tel:` link. **Never take a phone number from a Spanish HFS PDF.** Several have typos.
+- **Phone numbers:** copy them exactly as written in the English HTML, including the format, for example `1-877-805-5312`, `1-866-223-2817`, `2-1-1`. Never change a `tel:` link. **Never take a phone number from a Spanish HFS PDF.** Several have typos.
 - **TTY:** keep "TTY:" before the number ("TTY: 1-866-324-5553"). Where the English explains it ("TTY = for deaf or hard of hearing."), write: "TTY = para personas sordas o con dificultad para oír." about also explains it once, in the ACA-notice description (approved addition, `translator-notes.md` section 5).
 - **Addresses, URLs, clinic and hospital names, statute citations (210 ILCS 70), and SHO #26-001:** unchanged.
 
@@ -82,7 +82,7 @@ Nav labels sit in one horizontal bar. Keep them as short as the Spanish below.
 | Bilingual (am-i-exempt, about) | bilingüe (no added language list). who-to-call's AFC card uses the owner's full sentence instead: "El sitio web está solo en inglés pero la línea telefónica es bilingüe (inglés y español)." |
 | Additional resources (phone-strip button) | Recursos adicionales |
 | Call (in hidden text "(call X)") | Llamar ("(llamar a X)") |
-| Information checked Nov. 2026. Call ahead, since programs and services can change. | Información revisada en noviembre de 2026. Llame antes de ir, porque los programas y servicios pueden cambiar. |
+| Information checked Dec. 2026. Call ahead, since programs and services can change. | Información revisada en diciembre de 2026. Llame antes de ir, porque los programas y servicios pueden cambiar. |
 | aria-label="Footer" | aria-label="Pie de página" |
 | This is not legal or medical advice. | Esta información no es asesoría legal ni médica. |
 | About this site | Acerca de este sitio |

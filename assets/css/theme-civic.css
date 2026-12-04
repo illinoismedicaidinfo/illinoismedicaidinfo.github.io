@@ -123,9 +123,13 @@ html[data-theme="civic"] .hero {
   color: var(--color-primary-contrast);
   padding: 2.25rem 0 2.75rem;
 }
-html[data-theme="civic"] .hero h1 { color: var(--color-primary-contrast); max-width: 14ch; }
+html[data-theme="civic"] .hero h1 { color: var(--color-primary-contrast); max-width: 20ch; }
 html[data-theme="civic"] .hero-sub { font-size: clamp(1.3125rem, 1.15rem + 0.8vw, 1.75rem); font-weight: 600; max-width: 30ch; line-height: 1.35; }
 html[data-theme="civic"] .hero-note { color: var(--color-primary-contrast); max-width: 48ch; }
+/* Reassurance box: the hero is navy, so the strong callout (navy) would vanish. Use a white panel with
+   normal text and keep the gold left rule: #1b1b1b on #ffffff 17.2:1; link #1a4480 on #ffffff 9.6:1. */
+html[data-theme="civic"] .hero .good-news { background: var(--color-surface); color: var(--color-text); }
+html[data-theme="civic"] .hero .good-news a { color: var(--color-link); }
 html[data-theme="civic"] .topic-grid { gap: 0.75rem; margin-top: 1.75rem; }
 html[data-theme="civic"] .topic-btn {
   background: var(--color-surface);

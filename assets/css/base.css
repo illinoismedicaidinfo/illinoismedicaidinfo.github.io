@@ -485,10 +485,10 @@ p a:not(.btn):not(.tel), li a:not(.btn):not(.tel):not(.card-link):not(.topic-btn
 .phone-strip + .site-footer { margin-top: 0; }
 
 /* ---------- Visitor prompt (DOM from visitor-count.js) ---------- */
-/* A quiet in-flow panel under the page title, scrolling with the page, until the visitor answers or skips.
-   Inserted by visitor-count.js right after .hero / .page-head inside <main>; no fixed position, no body padding. */
+/* A quiet in-flow panel near the end of the page, until the visitor answers or skips.
+   Inserted by visitor-count.js just before .phone-strip (or at the end of <main>); no fixed position, no body padding. */
 .vp {
-  max-width: 72rem; margin: var(--space-2) auto 0; padding: 0 1rem;
+  max-width: 72rem; margin: var(--space-3, 1.5rem) auto var(--space-3, 1.5rem); padding: 0 1rem;
   color: var(--color-text);
 }
 @media (min-width: 600px) { .vp { padding: 0 1.5rem; } }
@@ -632,3 +632,16 @@ p a:not(.btn):not(.tel), li a:not(.btn):not(.tel):not(.card-link):not(.topic-btn
   .quiz-actions .btn { flex: 1 1 100%; }
   h1, h2 { overflow-wrap: anywhere; hyphens: auto; }
 }
+
+/* ---------- Good news callout + call button (home hero, inner page heads) ---------- */
+/* The reassurance must be easy to see: dark green box near the top of the page. */
+.good-news { max-width: 46ch; margin-top: 1.25rem; }
+.good-news p { font-size: var(--text-lg, 1.1875rem); line-height: 1.45; }
+.good-news .source-note, .good-news .source-note a { color: var(--color-primary-contrast); font-size: 0.9375rem; }
+.page-head .good-news { max-width: 70ch; }
+.hero-call { margin: 1rem 0 0; }
+.hero-call .tel { font-size: 1.1875rem; padding: 0.5rem 1.25rem; white-space: normal; }
+
+/* Home key dates: 4 cards read as one timeline (2 x 2 on tablets, 4 across on wide screens) */
+@media (min-width: 600px) { .date-list-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 1000px) { .date-list-4 { grid-template-columns: repeat(4, 1fr); } }

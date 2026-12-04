@@ -16,6 +16,7 @@ The site counts each first-time visitor as one row in a Supabase table, then ask
 | `who-to-call.html` | Every phone number and website on the site in one list. |
 | `about.html` | What the site is and who made it, plus the full **Sources** list (`about.html#sources`), grouped by topic. Edit the placeholder text here. |
 | `es/` | The same 7 pages in Spanish, with the same file names. See [Languages](#languages). |
+| `docs/translation/` | Spanish translation docs: glossary (`glossary.md`), style guide (`style-guide.md`), external link map (`link-map.md`), and translator notes for the reviewer (`translator-notes.md`). |
 | `assets/css/base.css` | Layout and components for every page. Colors, fonts, and shapes come from the theme file. |
 | `assets/css/theme-green.css` | Theme A: the flyer's green and mint palette. This is the default. |
 | `assets/css/theme-civic.css` | Theme B: navy and gold, public-service look. |

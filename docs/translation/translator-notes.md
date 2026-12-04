@@ -47,7 +47,7 @@ The Spanish mirrors all of these on purpose. Fix the English first; then tell th
 
 **Ambiguous or inconsistent statements**
 - **keep, Non-citizens:** "Have a green card and are a veteran, on active duty, or their spouse or child": whose spouse or child, and must the spouse or child also have a green card?
-- **"(first renewals: March)"** (index, am-i-exempt) gives no year (presumably 2027; about says March 2027).
+- FIXED 4 Dec. 2026: **"(first renewals: March)"** (index, am-i-exempt) now says March 2027.
 - **"after 5 p.m." on Dec. 31, 2026**: no time zone (presumably Central).
 - **"Mon–Fri 8:30–5:30"** (AIDS Foundation Chicago): no a.m./p.m. The Spanish infers 8:30 a. m. to 5:30 p. m.
 - **"New applicants are checked on the month before they apply"** (about) and **"SNAP counting for Medicaid"** (about) are terse.
@@ -56,19 +56,19 @@ The Spanish mirrors all of these on purpose. Fix the English first; then tell th
 - **"Work rules" vs "work requirements"**: the English uses both. The Spanish uses one term ("requisitos laborales"), so readers do not think they are different things.
 
 **Checkbox vs result card mismatches (am-i-exempt) and similar**
-- Step 1 checkbox says "have Medicare or qualify for it"; the not-aca card says only "have Medicare".
+- FIXED 4 Dec. 2026: the not-aca card now says "have Medicare or qualify for it", like the Step 1 checkbox.
 - index says "don't have a child under 18 living with them"; the quiz and the HFS letter say a *related* child.
-- keep's exemption list says "a veteran rated 100% disabled" without saying by the VA; am-i-exempt says "by the VA".
+- FIXED 4 Dec. 2026: keep's exemption list now says "a veteran rated 100% disabled by the VA" (the Spanish already said "del VA").
 
 **Naming inconsistencies**
-- "AIDS Foundation Chicago" (am-i-exempt health card, who-to-call card) vs "AIDS Foundation of Chicago" (source links). The Spanish copies each.
+- FIXED 4 Dec. 2026: "AIDS Foundation Chicago" vs "AIDS Foundation of Chicago"; all pages now say "AIDS Foundation of Chicago".
 - "Family Care" (site) vs "FamilyCare" (HFS's spelling).
-- "Illinois immigrant rights hotline (ICIRR)" (get-care, clinics, who-to-call) vs "The Family Support Hotline" (about). Same number, two names.
+- FIXED 4 Dec. 2026: "Illinois immigrant rights hotline (ICIRR)" vs "The Family Support Hotline"; all pages now use "Family Support Hotline".
 
 **Dead, mislabeled or unverified links** (from `link-map.md`)
 - FIXED 30 Nov. 2026 (owner): dead "Pay my bill" (`?p=138910`) now links `.../patient-and-visitors/billing-and-insurance/` (Spanish: `.../es/paciente-y-visitantes/facturacion-y-seguros/`, no label); dead 210 ILCS 80 link now `ilga.gov/Legislation/ILCS/Details?ActID=1233&ChapterID=21`; dead chicago.gov FQHC flyer (PDF) now the city's "Find a Community Health Center" web page.
 - UNSOURCED BODY CLAIMS, REMOVED (owner, 30 Nov. 2026): after the city flyer was replaced, no cited source supported "Any immigration status is welcome." (get-care, Community health centers; ES "Son bienvenidas las personas de cualquier estatus migratorio.") or "Each has more sites; call to find one near you." (clinics, health-center group; ES "Cada centro tiene más sedes; ..."). Both sentences were cut in both languages. The about source description now says only "No one is turned away for not being able to pay." Esperanza's number (clinics) is still covered by the CDC listing cited on its card.
-- WRONG LANGUAGE PATH: "All are welcome" (clinics, who-to-call, about) uses the Arabic `/ar/` path. The Spanish pages already use the `/es/` page.
+- FIXED 4 Dec. 2026, WRONG LANGUAGE PATH: "All are welcome" (clinics, who-to-call, about) used the Arabic `/ar/` path; the English pages now use the `/press-release/` URL. The Spanish pages already use the `/es/` page.
 - FIXED 30 Nov. 2026: `?p=` shortlinks replaced by canonical URLs and real titles (cookcountypublichealth.org testing-sites page; Stateline; SHVS). The AIDS Foundation `?p=833` blog post is replaced by the IDPH Ryan White CARE and HOPWA page. See `link-map.md`.
 - FIXED 1 Dec. 2026 (PR `fact-check-dec-2026`), ADAP and premiums: the IDPH page lists premium help as a separate "Premium Assistance" unit alongside ADAP, so the sentences no longer say ADAP pays premiums. New wording: keep "If you're living with HIV, the state HIV program may help pay health insurance premiums."; who-to-call card "Illinois HIV Helpline (ADAP)" ("help with HIV medicines (ADAP) and with health insurance premiums"); about IDPH note "premium help (CHIC, separate from ADAP)". New Spanish strings: section 9. The owner confirmed the card name (section 9).
 - MISLABELED: `https://communityhealth.org/9347-2/`, labeled "CommunityHealth", is a press article (ICIRR, "Healing Without Borders").
@@ -85,8 +85,15 @@ The Spanish mirrors all of these on purpose. Fix the English first; then tell th
 - about non-citizen notice: now "CN 26.27 (July 6, 2026, PDF)"; the August notice CN 26.28 was added as its own source.
 
 **Open, for the site owner (from the Nov. 30, 2026 enforcement delay)**
-- **Dec. 31, 2026 new-applicant cutoff not changed.** It is unclear how the hold-harmless period affects new applicants (KFF says states can suspend application denials). The cutoff appears on index (Key dates: "Dec. 31, 2026 / Work rules apply to new applications made after 5 p.m.") and am-i-exempt ("For everyone" box: "New applications after 5 p.m. on Dec. 31, 2026 must meet them too."), and in both Spanish copies. keep's "New applicants" callout (no date) is related.
+- **OPEN. Dec. 31, 2026 new-applicant cutoff not changed.** Owner decision 4 Dec. 2026: no change until HFS states how applicants are treated. (keep's "New applicants" callout now carries the same date condition as index and am-i-exempt; see section 10. No statement about denials was added.) It is unclear how the hold-harmless period affects new applicants (KFF says states can suspend application denials). The cutoff appears on index (Key dates: "Dec. 31, 2026 / Work rules apply to new applications made after 5 p.m.") and am-i-exempt ("For everyone" box: "New applications after 5 p.m. on Dec. 31, 2026 must meet them too."), and in both Spanish copies. keep's "New applicants" callout (no date) is related.
 - **July 1 vs Oct. 1, 2027.** The State release says customers should be ready "for full implementation of the new work rules beginning July 1, 2027", and also that the earliest anyone would lose or be denied Medicaid for work rules is Oct. 1, 2027. The site uses only Oct. 1, 2027. Decide whether to mention July 1, 2027.
+  - **RESOLVED 4 Dec. 2026 by owner decision:** site uses Oct. 1, 2027, the first date coverage can be lost, as the State's Nov. 30 release says; no July 1 date added.
+- **RESOLVED 4 Dec. 2026 by owner decision: CN 26.28 date.** Owner opened the PDF; no printed date matches the 07/24/2026 in the file name; site keeps Aug. 10, 2026.
+- **RESOLVED 4 Dec. 2026: organisation names** (each now matches the name the organisation uses on its own site; see section 10, rows 13-21):
+  - AIDS Foundation of Chicago (was also "AIDS Foundation Chicago"). Source: https://www.aidschicago.org/i-need/medicaid-medicare-and-health-insurance/ (page title; loaded in a browser because the site returns 403 to fetchers). The page calls 312-784-9060 "The AFC Insurance Hotline"; the site does not name the line.
+  - ICIRR's Family Support Hotline (was also "Illinois immigrant rights hotline"). Source: https://www.icirr.org/resources ("call ICIRR's Family Support Hotline at 1-855-435-7693"; footer "Illinois Coalition for Immigrant and Refugee Rights"). Spanish coalition name "Coalición de Illinois pro Derechos de los Inmigrantes y Refugiados" (was "por los Derechos") from https://es.icirr.org/resources body text.
+  - Aunt Martha's Health & Wellness (organisation; logo alt and footer) and Chicago Heights Family Health Center (the 500 Dixie Hwy site; page heading). Source: https://auntmarthas.org/location/family-health-wellness-center. clinics and who-to-call keep the organisation name; about's source link now names both.
+  - ACCESS Westside Family Health Center (was also "ACCESS Westside Health Center"). Source: https://www.achn.net/locations/location-pages/access-westside-family-health-center/ (page heading). That page lists the site phone as 773.762.2435; the site shows ACCESS's central 866-267-2353 (not changed).
 
 ## 4. Link decisions
 
@@ -102,7 +109,7 @@ Rule: "(en inglés)" sits inside the link text, at the end. When the link text e
 | getmedicaidfacts.com | keep, who-to-call, about | `https://getmedicaidfacts.com/es/` | none | Verified Spanish site. |
 | Cook County Health: CareLink | get-care, who-to-call, about | `https://cookcountyhealth.org/es/enlace-de-cuidado/` | none | Verified. Link text keeps "CareLink" (not "Enlace de cuidado"). |
 | Cook County Health: locations / Contact Us | clinics, who-to-call, about | `https://cookcountyhealth.org/es/contactenos/` | none | Verified. Spanish page title is only "Contáctenos", so "Locations" is lost in about's link text. |
-| Cook County Health: All are welcome | clinics, who-to-call, about | `https://cookcountyhealth.org/es/presione-soltar/cook-county-health-all-are-welcome-here-aqui-todos-son-bienvenidos/` | none | Verified; also avoids the English page's `/ar/` bug. |
+| Cook County Health: All are welcome | clinics, who-to-call, about | `https://cookcountyhealth.org/es/presione-soltar/cook-county-health-all-are-welcome-here-aqui-todos-son-bienvenidos/` | none | Verified; also avoided the English page's `/ar/` bug (FIXED 4 Dec. 2026: English pages now use the `/press-release/` URL). |
 | Illinois Legal Aid Online (appeals, Get Legal Help, its FAQ) | exempt, who-to-call, about | `https://es.illinoislegalaid.org/...` (same paths) | none | Verified. |
 | Erie Sankofa Village | clinics, about | `https://www.eriefamilyhealth.org/es/locations/sankofavillage/` | none | Verified, but much body text is still English. Consider "(en parte en inglés)" (would need a site-owner decision). |
 | CommunityHealth home | clinics, who-to-call | `https://communityhealth.org/#espanol` | none | Spanish section on the same page; anchor not tested in a browser. |
@@ -121,7 +128,7 @@ These were in the first draft, not in the English, and were removed by the edito
 | 1 | ABE has a Spanish switch | keep (Steps, step 1); exempt (group-unsure card) | Restored | keep: `Vaya a abe.illinois.gov (puede elegir "Español" en la parte de arriba).` exempt: see #2 (same parenthesis). |
 | 2 | Describes ABE | exempt (group-unsure card) | Restored | `Inicie sesión en Manage My Case ("Administrar mi caso") en abe.illinois.gov (el sitio del Estado para pedir y administrar beneficios; puede elegir "Español" en la parte de arriba).` |
 | 3 | AIDS Foundation Chicago line is bilingual in English and Spanish | exempt (health card); about (AFC source description) | Restored on exempt; also added on about (caller instruction, consistent with the owner's statement). who-to-call left as the owner wrote it. | exempt: `(bilingüe, inglés y español; lunes a viernes, de 8:30 a. m. a 5:30 p. m.)` about: `Número de teléfono, ayuda bilingüe (inglés y español) y horario.` who-to-call (unchanged, owner's text): `El sitio web está solo en inglés pero la línea telefónica es bilingüe (inglés y español).` |
-| 4 | Says what ADAP does | keep (If you lose Medicaid); about (HFS prescriptions item) | Restored | `el AIDS Drug Assistance Program (ADAP), programa que ayuda a pagar medicamentos para el VIH` |
+| 4 | Says what ADAP does | keep (If you lose Medicaid); about (HFS prescriptions item) | Restored. keep: superseded 1 Dec. 2026 (see §9); about only | `el AIDS Drug Assistance Program (ADAP), programa que ayuda a pagar medicamentos para el VIH` |
 | 5 | Defines the ACA | keep (Work requirements, last paragraph); about (ACA-notice description) | Restored | keep: `La ACA es la Ley de Cuidado de Salud Asequible, u Obamacare.` about: `("ACA Adults"; la ACA es la Ley de Cuidado de Salud Asequible, u Obamacare)` |
 | 6 | "declarar **por escrito**" (attestation is written) | exempt (For everyone); about (first source) | **Skipped.** On 30 Nov. 2026, after reading the sources, the owner decided the attestation sentences on exempt, keep and about must not say written. | (none; sentences stay "declarar que la tiene" / "cómo declarar que tiene una exención") |
 | 7 | Letter term for coverage period | keep (Keeping your coverage) | Restored | `su período de cobertura (las cartas lo llaman "período de elegibilidad")` |
@@ -231,7 +238,7 @@ Note: this page has no Case Summary click path; only Manage My Case and "medical
 | 21 | Non-citizens list | (see top priority #3) / Are under 19 or pregnant (any immigration status) / Were already in HBIS, AATV, or certain other state programs | ... / Son menores de 19 años o están embarazadas (sin importar su estatus migratorio) / Ya estaban en HBIS (programa estatal para inmigrantes mayores), AATV (...) o algunos otros programas del Estado | LEGAL / TERM | HBIS gloss unverified. |
 | 22 | Who lost Medicaid | (see top priority #2) | | AMBIGUOUS-SOURCE | |
 | 23 | If you lose Medicaid | Citizens and qualifying non-citizens can apply for marketplace insurance through Get Covered Illinois. | Las personas ciudadanas y las personas no ciudadanas que califican pueden solicitar un seguro del Mercado de Seguros Médicos a través de Get Covered Illinois. | TERM | GCI gloss removed. |
-| 24 | If you lose Medicaid | If you're living with HIV, the AIDS Drug Assistance Program may help pay certain marketplace premiums. | Si vive con el VIH, el AIDS Drug Assistance Program puede ayudarle a pagar ciertas primas del Mercado. | TERM | ADAP description removed. Spanish availability of the ADAP line unknown. |
+| 24 | If you lose Medicaid | If you're living with HIV, the AIDS Drug Assistance Program may help pay certain marketplace premiums. | Si vive con el VIH, el AIDS Drug Assistance Program puede ayudarle a pagar ciertas primas del Mercado. | TERM | ADAP description removed. Spanish availability of the ADAP line unknown. Superseded 1 Dec. 2026, see §9. |
 | 25 | Sources | HFS work rules toolkit / exemptions guide / non-citizen guide / non-citizen toolkit / Illinois Attorney General | Materiales de HFS sobre los requisitos laborales (en inglés) / Guía de HFS sobre exenciones (en inglés) / Guía de HFS para personas que no son ciudadanas (en inglés) / Materiales de HFS para personas que no son ciudadanas (en inglés) / Illinois Attorney General (Procurador General de Illinois) (en inglés) | LINK | Reverted to English PDFs; labels unified across pages. |
 | 26 | Jump nav, buttons | (several) | (longer) | LENGTH | Section 6. |
 
@@ -319,7 +326,7 @@ General: "ACA Adult" about the reader = "estar en el grupo de adultos de la ACA"
 | 2 | Medicaid section | TTY = for deaf or hard of hearing. | TTY = para personas sordas o con dificultad para oír. | TERM | Style guide wording. |
 | 3 | HFS card | Medicaid (HFS) | Medicaid (HFS) | TERM | No full HFS name on this page (site-wide table). |
 | 4 | Appeals card | Medicaid Appeals / Medicaid appeals | Apelaciones de Medicaid / Apelaciones de Medicaid | TERM | Descriptive; title and description now identical, as in English. |
-| 5 | ADAP card | AIDS Drug Assistance Program / If you're living with HIV, may help pay certain marketplace premiums. | AIDS Drug Assistance Program / Si usted vive con el VIH, este programa puede ayudarle a pagar ciertas primas del Mercado de Seguros Médicos. | LEGAL | "este programa" added for grammar only. Wording unified with keep. |
+| 5 | ADAP card | AIDS Drug Assistance Program / If you're living with HIV, may help pay certain marketplace premiums. | AIDS Drug Assistance Program / Si usted vive con el VIH, este programa puede ayudarle a pagar ciertas primas del Mercado de Seguros Médicos. | LEGAL | "este programa" added for grammar only. Wording unified with keep. Superseded 1 Dec. 2026, see §9. |
 | 6 | AFC card | AIDS Foundation Chicago / The website is in English only but the phone line is bilingual (English and Spanish). / Mon–Fri 8:30–5:30 | AIDS Foundation Chicago (en inglés) / El sitio web está solo en inglés pero la línea telefónica es bilingüe (inglés y español). / lunes a viernes, de 8:30 a. m. a 5:30 p. m. | TERM | 30 Nov. 2026: owner's wording, confirming the Spanish phone line (final period added to match). The shorter "bilingual" mentions on am-i-exempt and about are unchanged. a.m./p.m. inferred. |
 | 7 | ICIRR card | Illinois immigrant rights hotline (ICIRR) / Need help finding care? Choose your language, then press 7 for healthcare. | Línea de derechos de inmigrantes de Illinois (ICIRR) / ¿Necesita ayuda para encontrar atención médica? Elija su idioma y luego marque el 7 para temas de salud. | TERM / LENGTH | Literal; section 5, #14. |
 | 8 | 2-1-1 card | Local services, free and 24/7. | Servicios locales, gratis, las 24 horas, todos los días. | TERM | |
@@ -410,3 +417,57 @@ Owner decisions, 1 Dec. 2026:
 | 12 | who-to-call (AIDS Foundation Chicago card); am-i-exempt (health card) | When you call, leave a message. (added after "...bilingual (English and Spanish)." on who-to-call and after "...Mon–Fri 8:30–5:30)." on am-i-exempt) | Cuando llame, deje un mensaje. | LEGAL / TERM | New sentence on both pages (decision (c)). It does not mention the operator, because the owner's test call was returned to the same menu. Not yet reviewed. |
 | 13 | about (Sources, clinics: testing sites) | Cook County Dept. of Public Health: Testing Sites in Cook County (Sept. 16, 2026) | Cook County Dept. of Public Health: Testing Sites in Cook County (16 de septiembre de 2026, en inglés) | LINK | Agency name changed back to English (was "Departamento de Salud Pública del Condado de Cook"), per decision (b). Description unchanged. |
 
+## 10. Dec. 4, 2026 consistency pass
+
+Strings written by the PR author on branch `link-and-docs-fixes` (not by the translator or the editor). None has been reviewed by a human Spanish reviewer yet. Existing Spanish from the es/ pages was reused wherever the same phrase already existed; the "Note" column says which.
+
+| # | Page | English | Spanish | Note |
+|---|---|---|---|---|
+| 1 | about (Sources, HFS ACA notice description) | Also the exemption screener, which is open now, and the ABE Customer Service number and TTY. | También la herramienta de evaluación de exenciones, que ya está disponible, y el número de teléfono y el número TTY (...) del Servicio al Cliente de ABE (ABE Customer Service). | Was "coming in late 2026" / "que llegará a finales de 2026". "ya está disponible" reused from am-i-exempt ("For everyone" box). |
+| 2 | who-to-call (new ABE card, heading) | ABE Customer Service | Servicio al Cliente de ABE (ABE Customer Service) | Glossary / style guide §4 form. |
+| 3 | who-to-call (new ABE card, description) | Wrong Medicaid group, SNAP status, or help with Manage My Case | Grupo de Medicaid equivocado, situación en SNAP o ayuda con Manage My Case ("Administrar mi caso") | New. Pieces reused from am-i-exempt ("el grupo equivocado", "su situación en SNAP"). Fragment, like the neighbouring cards. |
+| 4 | who-to-call (new ABE card, source) | Source: HFS letter to ACA Adults | Fuente: Carta de HFS a los adultos de la ACA | Reused from am-i-exempt; links the Spanish notice PDF, no label. |
+| 5 | get-care, who-to-call (CareLink number) | 1-866-223-2817 | 1-866-223-2817 | Display format only (was "(866) 223-2817"); tel: link unchanged. Style guide §3 still uses "(866) 223-2817" as an example. |
+| 6 | clinics (Cook County Health source note); who-to-call (Clinics list source note) | Cook County Health: Arlington Heights Health Center | Cook County Health: Arlington Heights Health Center (en inglés) | Reused from about. Added because the Contact Us page lists a number not in service. |
+| 7 | about (Sources, Medicaid changes) | HFS: Work requirements screener / HFS's screener. It can help you ask for an exemption. | HFS: Herramienta de evaluación de los requisitos laborales / La herramienta de evaluación de HFS. Le puede ayudar a pedir una exención. | Links `?lang=ES`, no label. Wording reused from am-i-exempt. |
+| 8 | about (Sources, Medicaid changes) | abe.illinois.gov / Manage My Case. Check your medical group and renewal date. | abe.illinois.gov / Manage My Case ("Administrar mi caso"). Revise su "medical group" (grupo médico) y su fecha de renovación. | Reused from who-to-call (Websites). No "(en inglés)" (section 4). |
+| 9 | about (Sources, Medicaid changes) | snapworkrequirements.illinois.gov / Where to find work programs. | snapworkrequirements.illinois.gov (en inglés) / Dónde buscar programas de trabajo. | Description new; "programas de trabajo" from am-i-exempt. |
+| 10 | about (Sources, clinics) | communityhealth.org / CommunityHealth free clinic's website. | communityhealth.org / El sitio web de la clínica gratuita CommunityHealth. | Links `/#espanol`, no label. Description new. |
+| 11 | about (Sources, clinics) | illinoisfreeclinics.org / Find a free clinic. | illinoisfreeclinics.org (en inglés) / Encuentre una clínica gratuita. | Reused from who-to-call (Websites). |
+| 12 | about (Sources, help lines) | Illinois Legal Aid Online's Get Legal Help / Where to get free legal help. | Obtenga ayuda legal de Illinois Legal Aid Online / Dónde obtener ayuda legal gratuita. | Link text reused from am-i-exempt; description new. Sits just below the FAQ item "Illinois Legal Aid Online: Get Legal Help" / "Obtenga ayuda legal"; the two titles are close. |
+| 13 | am-i-exempt (not-ACA result card) | ...have Medicare or qualify for it, have a related child... | ...tiene Medicare o tiene derecho a Medicare, vive con... | Matches checkbox; "tiene derecho a Medicare" reused from the Step 1 checkbox and keep. |
+| 14 | index (Key dates, Jan. 1, 2027) | (first renewals: March 2027) | (primeras renovaciones: marzo de 2027) | Year added; about already says March 2027. |
+| 15 | am-i-exempt ("For everyone" box) | (first renewals: March 2027) | (las primeras renovaciones son en marzo de 2027) | Year added. |
+| 16 | am-i-exempt ("For everyone" box) | HFS's <a>screener</a> is open now. | La <a>herramienta de evaluación</a> de HFS ya está disponible. | No longer names abe.illinois.gov; links aberp.illinois.gov/screener/ABAWD (`?lang=EN` / `?lang=ES`), like the page's other screener links. |
+| 17 | keep (exemptions list) | Are a veteran rated 100% disabled by the VA | (unchanged) Es veterano o veterana con una calificación de discapacidad del 100% del VA (Departamento de Asuntos de Veteranos) | English only; the Spanish already had "del VA". |
+| 18 | keep ("New applicants" callout) | Work rules apply to new applications made after 5 p.m. on Dec. 31, 2026. (added before "You must have met one requirement...") | Los requisitos laborales se aplican a las solicitudes nuevas hechas después de las 5 p. m. del 31 de diciembre de 2026. | Reused from index Key dates, with the year added. No statement on denials (open item, section 3). |
+| 19 | keep (lead) | getmedicaidfacts.com link now `https://getmedicaidfacts.com/` | (unchanged, `/es/`) | URL only. |
+| 20 | am-i-exempt (health card); who-to-call (card heading) | AIDS Foundation of Chicago | AIDS Foundation of Chicago; who-to-call: AIDS Foundation of Chicago (en inglés) | Was "AIDS Foundation Chicago". Name from aidschicago.org page title. |
+| 21 | get-care, clinics (ICIRR line) | Family Support Hotline of the Illinois Coalition for Immigrant and Refugee Rights (ICIRR) | Línea Directa de Apoyo Familiar de la Coalición de Illinois pro Derechos de los Inmigrantes y Refugiados (ICIRR) | English was "Illinois immigrant rights hotline (ICIRR)". Spanish: "por los Derechos" -> "pro Derechos" (es.icirr.org). |
+| 22 | who-to-call (ICIRR card heading) | ICIRR's Family Support Hotline (Illinois Coalition for Immigrant and Refugee Rights) | Línea Directa de Apoyo Familiar de ICIRR (Coalición de Illinois pro Derechos de los Inmigrantes y Refugiados) | Same changes as row 21. |
+| 23 | about (ICIRR source description) | (unchanged) The Family Support Hotline... | La Family Support Hotline (Línea Directa de Apoyo Familiar) de ICIRR (Coalición de Illinois pro Derechos de los Inmigrantes y Refugiados)... | "pro Derechos" only. |
+| 24 | clinics (card heading, call-button hidden text); who-to-call (Clinics list) | ACCESS Westside Family Health Center | ACCESS Westside Family Health Center | Was "ACCESS Westside Health Center"; name from achn.net location page. Hidden text: "(llamar a ACCESS Westside Family Health Center)". |
+| 25 | about (Sources, clinics) | Aunt Martha's Health & Wellness: Chicago Heights Family Health Center | Aunt Martha's Health & Wellness: Chicago Heights Family Health Center | Was "Aunt Martha's: ...". Organisation and site names from auntmarthas.org. The Spanish page linked heads this address "Centro de salud y bienestar pediátrico" (section 4). |
+| 26 | who-to-call (HIV helpline card) | Illinois HIV Helpline (ADAP and CHIC) / ...help with HIV medicines (ADAP) and with health insurance premiums (CHIC). | Illinois HIV Helpline (ADAP y CHIC) / ...ayuda con medicamentos para el VIH (ADAP) y con las primas del seguro médico (CHIC). | Owner decision 4 Dec. 2026: IDPH lists premium help as CHIC (Continuation of Health Insurance Coverage), separate from ADAP, same helpline 1-800-825-3518. Acronyms kept; follows es/about "(CHIC, distinto de ADAP)". Numbers and TTY unchanged. |
+
+## 11. Homepage changes from PR #8 (written by the PR author, not yet reviewed by the translator)
+
+From `git diff 9c41113 origin/fact-check-dec-2026 -- es/` (commits 822f374, 81fa265). The am-i-exempt and keep changes only move existing boxes (am-i-exempt: quiz note moved below the reassurance box; keep: the "Actualización" box moved up, text unchanged).
+
+| Page | English | Spanish |
+|---|---|---|
+| index (h1) | Medicaid in Illinois: what's changing and what to do | Medicaid en Illinois: qué está cambiando y qué hacer |
+| index (hero box) | No one will lose or be denied Medicaid for not meeting work rules before Oct. 1, 2027. Keep renewing on time and opening mail from the State. | Nadie perderá Medicaid, ni se le negará, por no cumplir con los requisitos laborales antes del 1 de octubre de 2027. Siga renovando a tiempo y abriendo el correo del Estado. |
+| index (hero call button) | Call HFS: 1-877-805-5312 | Llame a HFS: 1-877-805-5312 |
+| index (Who is affected) | Your State letters may say "ACA Adult." (added) | Sus cartas del Estado pueden decir "ACA Adult". |
+| index (Who is affected) | "medical group" (the kind of Medicaid you have) | "medical group" (grupo médico, es decir, el tipo de Medicaid que tiene) |
+| index (Key dates, Oct. 1, 2026) | Some non-citizens lost Medicaid paid for with federal money. | Algunas personas que no son ciudadanas perdieron el Medicaid pagado con dinero del gobierno federal. |
+| index (Key dates, Dec. 31, 2026) | Work rules apply to new applications made after 5 p.m. on Dec. 31. | Los requisitos laborales se aplican a las solicitudes nuevas hechas después de las 5 p. m. del 31 de diciembre. |
+| index (topics heading) | More help | Más ayuda |
+
+Spanish strings PR #8 removed:
+- index hero note: "Qué está cambiando en Illinois, qué hacer ahora y dónde pedir ayuda."
+- index h1: "Medicaid está cambiando"
+- index topics heading: "Encuentre lo que necesita"
+- index topic cards (titles and descriptions): "Mantenga su Medicaid", "¿Tengo exención?", "¿Qué puedo hacer si perdí Medicaid?", "A quién llamar".
+- index Key dates: "...perdieron el Medicaid pagado con fondos federales." (replaced, row above).

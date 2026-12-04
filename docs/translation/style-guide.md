@@ -82,7 +82,7 @@ Nav labels sit in one horizontal bar. Keep them as short as the Spanish below.
 | Bilingual (am-i-exempt, about) | bilingüe (no added language list). who-to-call's AFC card uses the owner's full sentence instead: "El sitio web está solo en inglés pero la línea telefónica es bilingüe (inglés y español)." |
 | Additional resources (phone-strip button) | Recursos adicionales |
 | Call (in hidden text "(call X)") | Llamar ("(llamar a X)") |
-| Information checked Nov. 2026. Call ahead, since programs and services can change. | Información revisada en noviembre de 2026. Llame antes de ir, porque los programas y servicios pueden cambiar. |
+| Information checked Dec. 2026. Call ahead, since programs and services can change. | Información revisada en diciembre de 2026. Llame antes de ir, porque los programas y servicios pueden cambiar. |
 | aria-label="Footer" | aria-label="Pie de página" |
 | This is not legal or medical advice. | Esta información no es asesoría legal ni médica. |
 | About this site | Acerca de este sitio |
